@@ -1,0 +1,6 @@
+[submodule "lib/SEC-Base-Classes"]
+	path = lib/SEC-Base-Classes
+	url = https://github.com/IEEE-UCF/SEC-Base-Classes
+[submodule "lib/elaspedMillis"]
+	path = lib/elaspedMillis
+	url = https://github.com/pfeerick/elapsedMillis
