@@ -4,6 +4,7 @@
  * @date 5/8/26
  * @brief Ultra simple subsystem that blinks LED
  */
+#pragma once
 #include "ThreadedSubsystem.h"
 
 #ifndef LED_BUILTIN
