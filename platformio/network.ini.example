@@ -1,0 +1,8 @@
+; cp network.ini.example network.ini
+; Octet fields are comma-separated; expanded into IPAddress(a,b,c,d).
+[network]
+wifi_ssid = YourSSID
+wifi_password = YourPassword
+static_ip = 192,168,1,100
+gateway = 192,168,1,1
+subnet = 255,255,255,0

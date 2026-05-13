@@ -6,16 +6,17 @@
  */
 #include <Arduino.h>
 
-#ifndef LED_BUILTIN
-#define LED_BUILTIN 2
-#endif
-
 #include <BlinkSubsystem.h>
+#include <LoggerSubsystem.h>
 
+LoggerSubsystem logger(Subsystem::BaseSetup{"log", 4096, 1, 0, 1});
 BlinkSubsystem blink(Subsystem::BaseSetup{"blink", 4096, 1, 1, 500});
 
 void setup() {
   Serial.begin(115200);
+  delay(1000);
+  logger.startTask();
+  blink.setLogger(logger.makeCallback());
   blink.startTask();
 }
 

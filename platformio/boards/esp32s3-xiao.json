@@ -9,10 +9,10 @@
     "extra_flags": [
       "-DARDUINO_XIAO_ESP32S3",
       "-DBOARD_HAS_PSRAM",
-      "-DARDUINO_USB_MODE=1",
+      "-DARDUINO_USB_MODE=0",
       "-DARDUINO_USB_CDC_ON_BOOT=1",
       "-DARDUINO_RUNNING_CORE=1",
-      "-DARDUINO_EVENT_RUNNING_CORE=1",
+      "-DARDUINO_EVENT_RUNNING_CORE=0",
       "-DCORE_DEBUG_LEVEL=5"
     ],
     "f_cpu": "240000000L",

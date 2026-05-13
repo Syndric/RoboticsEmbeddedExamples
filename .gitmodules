@@ -4,3 +4,6 @@
 [submodule "lib/elaspedMillis"]
 	path = lib/elaspedMillis
 	url = https://github.com/pfeerick/elapsedMillis
+[submodule "lib/apriltag-esp32"]
+	path = lib/apriltag-esp32
+	url = https://github.com/IEEE-UCF/apriltag-esp32.git
